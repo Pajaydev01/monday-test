@@ -1,0 +1,21 @@
+2025-08-20 22:49:09,437 [INFO] Set MONDAY_API_KEY in env to run integration tests.
+2025-08-20 22:49:38,010 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 22:52:31,628 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 22:54:58,721 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 22:56:20,635 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 22:56:22,442 [INFO] create_item() response: {'create_item': {'id': '9864711415', 'name': 'Uros Vukasinovic', 'url': 'https://wcr-ensemble.monday.com/boards/9863812859/pulses/9864711415'}}
+2025-08-20 23:00:25,505 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:01:26,322 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:01:53,880 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:02:06,673 [INFO] create_item() response: {'create_item': {'id': '9864767036', 'name': 'Ava Martinez', 'url': 'https://wcr-ensemble.monday.com/boards/9863812859/pulses/9864767036'}}
+2025-08-20 23:02:36,965 [INFO] Set MONDAY_API_KEY in env to run integration tests.
+2025-08-20 23:02:42,171 [INFO] Set MONDAY_API_KEY in env to run integration tests.
+2025-08-20 23:02:50,852 [INFO] Set MONDAY_API_KEY in env to run integration tests.
+2025-08-20 23:03:06,257 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:03:16,796 [INFO] create_item() response: {'create_item': {'id': '9864778311', 'name': 'Ava Martinez', 'url': 'https://wcr-ensemble.monday.com/boards/9863812859/pulses/9864778311'}}
+2025-08-20 23:11:53,972 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:12:20,871 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-20 23:12:50,131 [INFO] create_item() response: {'create_item': {'id': '9864871270', 'name': 'Seattle Downtown Condo', 'url': 'https://wcr-ensemble.monday.com/boards/9863812862/pulses/9864871270'}}
+2025-08-21 03:52:47,720 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-21 03:53:03,406 [INFO] me() response: {'id': '80180733', 'name': 'Automation Bot'}
+2025-08-21 03:53:05,019 [INFO] get_items() response: [{'id': '9864868460', 'column_values': {'color_mkv02dcb': {'id': 'color_mkv02dcb', 'type': 'status', 'label': 'In Preparation'}, 'board_relation_mkv0kse7': {'id': 'board_relation_mkv0kse7', 'type': 'board_relation', 'linked_items': [{'id': '9864868278', 'board': {'id': '9863812859'}, 'column_values': {'color_mkv0rr3m': {'id': 'color_mkv0rr3m', 'type': 'status', 'label': 'Direct'}, 'email_mkv0kf5x': {'id': 'email_mkv0kf5x', 'type': 'email', 'email': 'emily.davis@example.com'}}}]}, 'board_relation_mkv0z0bh': {'id': 'board_relation_mkv0z0bh', 'type': 'board_relation', 'linked_items': [{'id': '9864867329', 'board': {'id': '9863812859'}, 'column_values': {'color_mkv0rr3m': {'id': 'color_mkv0rr3m', 'type': 'status', 'label': 'Direct'}, 'email_mkv0kf5x': {'id': 'email_mkv0kf5x', 'type': 'email', 'email': 'jane.smith@example.com'}}}]}}}]

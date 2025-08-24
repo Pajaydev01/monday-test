@@ -1,0 +1,36 @@
+.git
+.gitignore
+.gitattributes
+
+# Python caches & builds
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Envs & secrets
+.env
+.env.*
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editors & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node (if present)
+node_modules/

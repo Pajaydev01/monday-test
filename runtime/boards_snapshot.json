@@ -1,0 +1,303 @@
+{
+  "Properties": {
+    "id": "9863812862",
+    "name": "Properties",
+    "workspace_id": "12023400",
+    "subscribers": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "owners": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "groups": [
+      {
+        "id": "topics",
+        "title": "All Proeprties"
+      }
+    ],
+    "columns": [
+      {
+        "id": "name",
+        "title": "Name",
+        "type": "name"
+      },
+      {
+        "id": "color_mkv02dcb",
+        "title": "Selling Status",
+        "type": "status"
+      },
+      {
+        "id": "board_relation_mkv0kse7",
+        "title": "Seller (Current Owner)",
+        "type": "board_relation"
+      },
+      {
+        "id": "numeric_mkv08e7t",
+        "title": "Price",
+        "type": "numbers"
+      },
+      {
+        "id": "location_mkv0jgrz",
+        "title": "Location",
+        "type": "location"
+      },
+      {
+        "id": "date_mkv0d1na",
+        "title": "Listing Date",
+        "type": "date"
+      },
+      {
+        "id": "button_mkv0qmbc",
+        "title": "Publish Listing",
+        "type": "button"
+      },
+      {
+        "id": "board_relation_mkv0z0bh",
+        "title": "Buyer Matches",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0zpca",
+        "title": "Previous Owner (Seller)",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0h98q",
+        "title": "New Owner (Buyer)",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv15kcp",
+        "title": "Selling Pipeline",
+        "type": "board_relation"
+      }
+    ]
+  },
+  "Contacts": {
+    "id": "9863812859",
+    "name": "Contacts",
+    "workspace_id": "12023400",
+    "subscribers": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "owners": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "groups": [
+      {
+        "id": "topics",
+        "title": "All Contacts"
+      }
+    ],
+    "columns": [
+      {
+        "id": "name",
+        "title": "Name",
+        "type": "name"
+      },
+      {
+        "id": "color_mkv0rr3m",
+        "title": "Type",
+        "type": "status"
+      },
+      {
+        "id": "dropdown_mkv1ecxc",
+        "title": "Role(s)",
+        "type": "dropdown"
+      },
+      {
+        "id": "text_mkv0g960",
+        "title": "First Name",
+        "type": "text"
+      },
+      {
+        "id": "text_mkv0n9jh",
+        "title": "Last Name",
+        "type": "text"
+      },
+      {
+        "id": "email_mkv0kf5x",
+        "title": "Email",
+        "type": "email"
+      },
+      {
+        "id": "phone_mkv06jqw",
+        "title": "Seller Phone",
+        "type": "phone"
+      },
+      {
+        "id": "text_mkv0vb1k",
+        "title": "Company",
+        "type": "text"
+      },
+      {
+        "id": "board_relation_mkv05mgx",
+        "title": "Deals",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0e034",
+        "title": "Properties to Sell",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0jy9a",
+        "title": "Properties to Buy",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0thzk",
+        "title": "Properties Sold",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv0btp9",
+        "title": "Properties Bought",
+        "type": "board_relation"
+      }
+    ]
+  },
+  "Selling Pipeline": {
+    "id": "9863812944",
+    "name": "Selling Pipeline",
+    "workspace_id": "12023400",
+    "subscribers": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "owners": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "groups": [
+      {
+        "id": "topics",
+        "title": "All Deals"
+      }
+    ],
+    "columns": [
+      {
+        "id": "name",
+        "title": "Name",
+        "type": "name"
+      },
+      {
+        "id": "color_mkv0k936",
+        "title": "Status",
+        "type": "status"
+      },
+      {
+        "id": "board_relation_mkv1scvv",
+        "title": "Properties",
+        "type": "board_relation"
+      },
+      {
+        "id": "board_relation_mkv06g9r",
+        "title": "Contacts",
+        "type": "board_relation"
+      },
+      {
+        "id": "long_text_mkv0k8sr",
+        "title": "Notes",
+        "type": "long_text"
+      },
+      {
+        "id": "long_text_mkv0hr0w",
+        "title": "Deal Summary",
+        "type": "long_text"
+      }
+    ]
+  },
+  "Leads": {
+    "id": "9864023165",
+    "name": "Leads",
+    "workspace_id": "12023400",
+    "subscribers": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "owners": [
+      {
+        "id": "80180733"
+      },
+      {
+        "id": "80412785"
+      }
+    ],
+    "groups": [
+      {
+        "id": "topics",
+        "title": "All Buyers"
+      }
+    ],
+    "columns": [
+      {
+        "id": "name",
+        "title": "Name",
+        "type": "name"
+      },
+      {
+        "id": "board_relation_mkv0hxza",
+        "title": "Interest",
+        "type": "board_relation"
+      },
+      {
+        "id": "color_mkv1gzhp",
+        "title": "Status",
+        "type": "status"
+      },
+      {
+        "id": "color_mkv0e1z3",
+        "title": "Type",
+        "type": "status"
+      },
+      {
+        "id": "email_mkv05bk0",
+        "title": "Email",
+        "type": "email"
+      },
+      {
+        "id": "phone_mkv0kxdw",
+        "title": "Phone",
+        "type": "phone"
+      },
+      {
+        "id": "pulse_log_mkv1kt8k",
+        "title": "Creation log",
+        "type": "creation_log"
+      }
+    ]
+  }
+}
